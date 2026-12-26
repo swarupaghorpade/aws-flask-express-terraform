@@ -14,7 +14,7 @@ app.get("/", async (req, res) => {
             <title>AWS Full Stack Application</title>
         </head>
         <body>
-            <h1>Express Frontend is Running!</h1>
+            <h1>Express Frontend is Running! - Jenkins CI/CD Updated</h1>
             <p>Welcome to AWS Flask and Express Project.</p>
             <a href="/api">Check Flask Backend</a>
         </body>
