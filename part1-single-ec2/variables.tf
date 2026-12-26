@@ -1,12 +1,23 @@
+
 variable "aws_region" {
-  default = "us-west-2"
+  description = "AWS region"
+  type        = string
+  default     = "us-west-2"
 }
 
 variable "instance_type" {
-  default = "t3.micro"
+  description = "EC2 instance type"
+  type        = string
+  default     = "t3.medium"
 }
 
 variable "key_name" {
   description = "AWS EC2 key pair name"
   type        = string
 }
+
+variable "admin_cidr" {
+  description = "Your public IP address in CIDR notation"
+  type        = string
+}
+
